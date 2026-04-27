@@ -1,0 +1,25 @@
+﻿@model IEnumerable<webApp_Parcial1_prog3.Models.Producto>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Bienvenido</h1>
+</div>
+
+<div style="text-align:left">
+     <h2>Productos favoritos</h2>
+</div>
+
+<ul style="list-style: none; padding:0;">
+    @foreach (var producto in Model)
+    {
+        <li style="border: 1px solid #ddd; border-radius: 8px; padding: 12px; margin-bottom: 8px; max-width: 400px;">
+            <strong> @producto.Nombre</strong> - @producto.Marca
+            <span style="float:right; color: green;"> @producto.Precio</span>
+        </li>
+
+    }
+</ul>
+
